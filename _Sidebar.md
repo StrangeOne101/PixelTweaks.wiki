@@ -1,0 +1,6 @@
+- [Home](https://github.com/StrangeOne101/PixelTweaks/wiki)
+- [Features](https://github.com/StrangeOne101/PixelTweaks/wiki/Features)
+- [Config](https://github.com/StrangeOne101/PixelTweaks/wiki/Config)
+- [Events](https://github.com/StrangeOne101/PixelTweaks/wiki/Events)
+  - [Event Types](https://github.com/StrangeOne101/PixelTweaks/wiki/Event-Types)
+  - [Conditions](https://github.com/StrangeOne101/PixelTweaks/wiki/Conditions)
