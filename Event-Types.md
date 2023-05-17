@@ -4,22 +4,25 @@ These are the types of events available to use within PixelTweaks. Note that not
 ## Battle Music
 **Type**: `battle_music`<br>
 **Description**: Plays when you battle a pokemon<br>
-**Properties**: `music` (Music Object)
+**Properties**: `music` ([Music Object](https://github.com/StrangeOne101/PixelTweaks/wiki/Event-Types#music-object))
 
 ## Background Music (Unimplemented)
 **Type**: `bgm`<br>
 **Description**: Plays when all conditions are met outside of battle<br>
-**Properties**: `music` (Music Object)
+**Properties**: `music` ([Music Object](https://github.com/StrangeOne101/PixelTweaks/wiki/Event-Types#music-object))
+
 
 ## Catch Music (Unimplemented)
 **Type**: `catch_music`<br>
 **Description**: Plays when a pokemon is caught. If undefined for the current conditions, the music will stay the same.<br>
-**Properties**: `music` (Music Object)
+**Properties**: `music` ([Music Object](https://github.com/StrangeOne101/PixelTweaks/wiki/Event-Types#music-object))
+
 
 ## Victory Music (Unimplemented)
 **Type**: `bgm`<br>
 **Description**: Plays when a pokemon is defeated. If undefined for the current conditions, the music will stay the same. <br>
-**Properties**: `music` (Music Object)
+**Properties**: `music` ([Music Object](https://github.com/StrangeOne101/PixelTweaks/wiki/Event-Types#music-object))
+
 
 # Music Object
 All music events require a Music object. All music objects must have at least ONE sound in them. Whether that is at the start, loop or end.
