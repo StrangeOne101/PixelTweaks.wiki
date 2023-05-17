@@ -1,4 +1,3 @@
-# Description
 These are the types of events available to use within PixelTweaks. Note that not all of these have been fully implemented yet.
 
 ## Battle Music
