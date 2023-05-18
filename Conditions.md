@@ -38,6 +38,6 @@ Description: When you are within range of something<br>
 Properties: `range` (Double). The range you can be in.
 
 ### Biomes (Untested)
-Condition Type: `biomes`<br>
+Condition Type: `biome`<br>
 Description: When a pokemon or the player is in the bounds of any of the provided biomes<br>
 Properties: `biomes` ([Resource Location](https://minecraft.fandom.com/wiki/Resource_location) array). A list of biomes that will fulfil this condition.
