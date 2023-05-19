@@ -22,7 +22,8 @@ Each event requires a `type`, `conditions` to let the event fire, and then prope
     "start": "pixeltweaks:arceus/intro",
     "loop": "pixeltweaks:arceus/loop",
     "end": ""
-  }
+  },
+  "priority": 10
 }
 ```
 Here is an example of the 1 event that comes with PixelTweaks 1.2. It defines that there is a new type of battle music when you battle a wild Arceus. When the battle triggers, it will play the `pixeltweaks:arceus/intro` sound before continuing to forever play (until the battle is over) `pixeltweaks:arceus/loop`. These sound files are defined [the same way normal sounds are defined in a resource pack](https://minecraft.fandom.com/wiki/Sounds.json)
