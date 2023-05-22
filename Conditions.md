@@ -30,14 +30,32 @@ Properties:
 ### Structure (Untested)
 Condition Type: `structure`<br>
 Description: When a pokemon or the player is in the bounds of any of the provided structures<br>
-Properties: `structures` ([Resource Location](https://minecraft.fandom.com/wiki/Resource_location) array). A list of structures that will fulfil this condition.
+Properties: 
+- `structures` ([Resource Location](https://minecraft.fandom.com/wiki/Resource_location) array). A list of structures that will fulfil this condition.
+- `invert` (Boolean) If true, the structures turn into biomes that stop this condition from being fulfilled. 
 
 ### Range (Untested)
 Condition Type: `range`<br>
 Description: When you are within range of something<br>
 Properties: `range` (Double). The range you can be in.
 
-### Biomes (Untested)
+### Biomes
 Condition Type: `biome`<br>
 Description: When a pokemon or the player is in the bounds of any of the provided biomes<br>
-Properties: `biomes` ([Resource Location](https://minecraft.fandom.com/wiki/Resource_location) array). A list of biomes that will fulfil this condition.
+Properties: 
+- `biomes` ([Resource Location](https://minecraft.fandom.com/wiki/Resource_location) array). A list of biomes that will fulfil this condition.
+- `invert` (Boolean) If true, the biomes turn into biomes that stop this condition from being fulfilled. 
+
+### Time
+Condition Type: `time`<br>
+Description: When the world time matches<br>
+Properties: 
+- `time` (`day`/`night`). The time of day for this condition to pass
+- `invert` (Boolean) If true, the condition becomes the time of day it will fail instead
+
+### Weather
+Condition Type: `weather`<br>
+Description: When the world weather matches<br>
+Properties: 
+- `weather` (`clear`/`rain`/`storm`). The weather in the world for the condition to pass
+- `invert` (Boolean) If true, the condition will fail when the weather doesn't match.
