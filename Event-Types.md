@@ -45,7 +45,7 @@ Here is an example of a music object
     "loop": "pixeltweaks:legendary/loop",
     "end": "pixeltweaks:legendary/end",
     "fade": {
-        "in": 1000
+        "in": 1000,
         "out": 1000
     },
     "volume": 1.0,
