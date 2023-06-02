@@ -5,14 +5,14 @@ Condition Type: `pokemon`<br>
 Description: When a pokemon matches the provided [pixelmon spec](https://pixelmonmod.com/wiki/Pokemon_spec)<br>
 Properties: 
 - `spec` (String). The specification a pokemon must match
-- `wild` (Boolean). Whether or not the encounter is a wild battle or not. Optional.
+- `wild` (Boolean). Whether or not the encounter is a wild battle. Optional.
 
 ### Pokemon List
 Condition Type: `pokemon_list`<br>
 Description: When a pokemon matches any the provided [pixelmon spec](https://pixelmonmod.com/wiki/Pokemon_spec)<br>
 Properties: 
 - `spec` (String array). The array version of spec. Must be in a list.
-- `wild` (Boolean). Whether or not the encounter is a wild battle or not. Optional.
+- `wild` (Boolean). Whether or not the encounter is a wild battle. Optional.
 
 ### Player
 Condition Type: `player`<br>
