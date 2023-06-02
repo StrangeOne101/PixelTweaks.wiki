@@ -3,12 +3,16 @@ Conditions are what let events fire. You can have as many as you like, but there
 ### Pokemon
 Condition Type: `pokemon`<br>
 Description: When a pokemon matches the provided [pixelmon spec](https://pixelmonmod.com/wiki/Pokemon_spec)<br>
-Properties: `spec` (String). The specification a pokemon must match
+Properties: 
+- `spec` (String). The specification a pokemon must match
+- `wild` (Boolean). Whether or not the encounter is a wild battle or not. Optional.
 
 ### Pokemon List
 Condition Type: `pokemon_list`<br>
 Description: When a pokemon matches any the provided [pixelmon spec](https://pixelmonmod.com/wiki/Pokemon_spec)<br>
-Properties: `spec` (String array). The array version of spec. Must be in a list.
+Properties: 
+- `spec` (String array). The array version of spec. Must be in a list.
+- `wild` (Boolean). Whether or not the encounter is a wild battle or not. Optional.
 
 ### Player
 Condition Type: `player`<br>
@@ -31,7 +35,7 @@ Properties:
 Condition Type: `structure`<br>
 Description: When a pokemon or the player is in the bounds of any of the provided structures<br>
 Properties: 
-- `structures` ([Resource Location](https://minecraft.fandom.com/wiki/Resource_location) array). A list of structures that will fulfil this condition.
+- `structures` ([Resource Location](https://minecraft.fandom.com/wiki/Resource_location) array). A list of structures that will fulfill this condition.
 - `invert` (Boolean) If true, the structures turn into biomes that stop this condition from being fulfilled. 
 
 ### Range (Untested)
@@ -43,7 +47,7 @@ Properties: `range` (Double). The range you can be in.
 Condition Type: `biome`<br>
 Description: When a pokemon or the player is in the bounds of any of the provided biomes<br>
 Properties: 
-- `biomes` ([Resource Location](https://minecraft.fandom.com/wiki/Resource_location) array). A list of biomes that will fulfil this condition.
+- `biomes` ([Resource Location](https://minecraft.fandom.com/wiki/Resource_location) array). A list of biomes that will fulfill this condition.
 - `invert` (Boolean) If true, the biomes turn into biomes that stop this condition from being fulfilled. 
 
 ### Time
