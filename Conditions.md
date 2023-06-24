@@ -64,3 +64,29 @@ Description: When the world weather matches<br>
 Properties: 
 - **`weather` (`clear`/`rain`/`storm`)** - The weather in the world for the condition to pass.
 - `invert` (Boolean) - If true, the condition will fail when the weather doesn't match.
+
+### Dimension
+Condition Type: `dimension`<br>
+Description: ![WIP](https://imgur.com/eC3LMas.png) WIP<br>
+Properties:
+- `dimensions` ([Resource Location](https://minecraft.fandom.com/wiki/Resource_location) array) - ![WIP](https://imgur.com/eC3LMas.png) WIP
+- `invert` (Boolean) - ![WIP](https://imgur.com/eC3LMas.png) WIP
+
+### Chance
+Condition Type: `chance`<br>
+Description: ![WIP](https://imgur.com/eC3LMas.png) WIP<br>
+Properties:
+- `chance` (Double) - ![WIP](https://imgur.com/eC3LMas.png) WIP
+
+### Calendar
+Condition Type: `calendar`<br>
+Description: ![WIP](https://imgur.com/eC3LMas.png) WIP<br>
+Properties:
+- `start` (Start Object) - The starting date/time the music will play. 
+- `end` (End Object) - The ending date/time the music will play.
+   * `year` (Integer) - The specified year (Ex: `2022`)
+   * `month` (Integer) - The specified month (Ex: `6` for 'June')
+   * `day_of_week` (Integer) - The specified day of the week (Ex: `1` for 'Every Monday')
+   * `day` (Integer) - The specified day of the month (Ex: `20` for 'Day 20 of a month')
+   * `hour` (Integer) - The specified hour of the day (Ex: `23` for 'Hour 23' or '11 PM')
+   * `minute` (Integer) - The specified minute of the hour (Ex: `59` for 'Minute 59 of the Hour')
