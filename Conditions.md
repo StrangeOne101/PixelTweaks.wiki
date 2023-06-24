@@ -1,4 +1,4 @@
-Conditions are what let events fire. You can have as many as you like, but there must be at least one. Properties labeled in **bold** are **required** and not optional. Certain condition types have completely optional properties, applying the event to all instances of the condition type.
+Conditions are what let events fire. You can have as many as you like, but there must be at least one. Properties labeled in **bold** are **required** and not optional. Certain condition types have completely optional properties, applying the event to all instances of the condition type if no properties are used.
 
 ### Pokémon
 Condition Type: `pokemon`<br>
