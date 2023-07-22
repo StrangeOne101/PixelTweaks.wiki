@@ -1,5 +1,7 @@
 - [Home](https://github.com/StrangeOne101/PixelTweaks/wiki)
 - [Features](https://github.com/StrangeOne101/PixelTweaks/wiki/Features)
+  - [Client Features](https://github.com/StrangeOne101/PixelTweaks/wiki/Features-Client)
+  - [Server Features](https://github.com/StrangeOne101/PixelTweaks/wiki/Features-Server)
 - [Config](https://github.com/StrangeOne101/PixelTweaks/wiki/Config)
 - [Events](https://github.com/StrangeOne101/PixelTweaks/wiki/Events)
   - [Event Types](https://github.com/StrangeOne101/PixelTweaks/wiki/Event-Types)
