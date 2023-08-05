@@ -4,5 +4,6 @@
   - [Server Features](https://github.com/StrangeOne101/PixelTweaks/wiki/Features-Server)
 - [Config](https://github.com/StrangeOne101/PixelTweaks/wiki/Config)
 - [Events](https://github.com/StrangeOne101/PixelTweaks/wiki/Events)
-  - [Event Types](https://github.com/StrangeOne101/PixelTweaks/wiki/Event-Types)
+  - [Music Events](https://github.com/StrangeOne101/PixelTweaks/wiki/Music-Events)
+  - [Overlay Event](https://github.com/StrangeOne101/PixelTweaks/wiki/Overlay-Event)
   - [Conditions](https://github.com/StrangeOne101/PixelTweaks/wiki/Conditions)
