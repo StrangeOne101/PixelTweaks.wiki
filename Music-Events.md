@@ -77,6 +77,7 @@ All of the following events require a Music or Sound object.
   - `out` (Long) - How long to fade tracks out (in milliseconds). Optional. Defaults to 1000
 - `volume` (Float) - The volume of the sounds. Optional. Defaults to 1.0. Values above 1 will not make it any louder.
 - `pitch` (Float) - The pitch of the sounds. Optional. Defaults to 1.0. Min 0.1 and max 2.0
+- `cutOtherMusic` (Boolean) - Whether other music should be cut when playing. Optional. Defaults to true.
 
 # Sound Object
 
@@ -88,12 +89,20 @@ All of the following events require a Music or Sound object.
 - `volume` (Float) - The volume of the sounds. Optional. Defaults to 1.0. Values above 1 will not make it any louder.
 - `pitch` (Float) - The pitch of the sounds. Optional. Defaults to 1.0. Min 0.1 and max 2.0
 
-# Example Event
-Here is an example of a battle music event.
+# Example Events
+Here is an example of a battle music event. This would play Battle Music around Arceus
 
 ```json
-"type": "battle_music",
-"music": {
+{
+  "type": "battle_music",
+  "conditions": [
+    {
+      "type": "pokemon",
+      "spec": "species:arceus",
+      "wild": true
+    }
+  ],
+  "music": {
     "start": "pixeltweaks:legendary/intro",
     "loop": "pixeltweaks:legendary/loop",
     "end": "pixeltweaks:legendary/end",
@@ -103,5 +112,41 @@ Here is an example of a battle music event.
     },
     "volume": 1.0,
     "pitch": 1.0
+  },
+  "priority": 100
+}
+```
+
+Here is an event that would play when you catch a pokemon
+```json
+{
+  "type": "battle_action",
+  "action": "CATCH",
+  "music": {
+    "start": "pixeltweaks:catch_tune",
+    "loop": "pixeltweaks:catch_loop",
+    "fade": {
+        "in": 0,
+        "out": 1000
+    },
+    "cutOtherMusic": true
+  },
+  "priority": 500
+}
+```
+
+Here is an event that would play a sound when a pokemon gets burned, or takes damage from a burn
+```json
+{
+  "type": "battle_action",
+  "action": "BURN",
+  "sound": {
+    "sound": "pixeltweaks:burn",
+    "fade": {
+        "in": 0,
+        "out": 0
+    },
+  },
+  "priority": 500
 }
 ```
